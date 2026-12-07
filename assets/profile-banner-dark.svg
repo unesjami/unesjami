@@ -1,68 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="banner-title banner-desc">
   <title id="banner-title">Unes Jami — Automation, Web &amp; Software Developer</title>
-  <desc id="banner-desc">Minimal developer profile banner with gently animated neural signals, emerald accents and theme-matched typography.</desc>
+  <desc id="banner-desc">Minimal developer profile banner with two orderly, three-layer neural network motifs and animated signals.</desc>
   <style>
-    .neural-signal { stroke-dasharray: 4 96; stroke-dashoffset: 100; opacity: 0; animation: signal-flow 6s linear infinite; }
-    .neural-node { animation: node-breathe 5.4s ease-in-out infinite; }
-    @keyframes signal-flow { 0% { stroke-dashoffset: 100; opacity: 0; } 12% { opacity: .85; } 75% { opacity: .85; } 90%,100% { stroke-dashoffset: 0; opacity: 0; } }
-    @keyframes node-breathe { 0%,100% { opacity: .45; } 50% { opacity: .95; } }
-    @media (prefers-reduced-motion: reduce) { .neural-signal { animation: none; opacity: 0; } .neural-node { animation: none; opacity: .65; } }
+    .network-signal { stroke-dasharray: 6 100; stroke-dashoffset: 100; opacity: 0; animation: network-flow 6s linear infinite; }
+    .network-core { animation: network-activate 6s ease-in-out infinite; }
+    @keyframes network-flow { 0%,8% { stroke-dashoffset: 100; opacity: 0; } 14% { opacity: .9; } 66% { opacity: .9; } 76%,100% { stroke-dashoffset: -6; opacity: 0; } }
+    @keyframes network-activate { 0%,55%,100% { opacity: .5; } 70%,78% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .network-signal,.network-core { animation: none; } .network-signal { opacity: 0; } .network-core { opacity: .75; } }
   </style>
   <rect x=".5" y=".5" width="959" height="229" rx="17" fill="#161D24" stroke="#303B45"/>
-  <g fill="none" stroke="#303B45" stroke-width="1" stroke-linecap="round">
-    <path d="M28 80V28H80M880 28H932V80M28 150V202H80M880 202H932V150"/>
-
-  </g>
   <g fill="#5EE3B3">
     <rect x="464" y="29" width="32" height="3" rx="1.5"/>
   </g>
   <g class="neural-wing" aria-hidden="true">
-    <g fill="none" stroke="#5EE3B3" stroke-opacity=".23" stroke-width="1.15" stroke-linecap="round">
-      <path d="M38 76 C65 76 66 110 96 110 S147 72 174 72 S198 98 220 115"/>
-      <path d="M38 153 C61 153 72 110 96 110 S144 157 174 157 S199 129 220 115"/>
-      <path d="M38 76 C72 76 67 153 96 153 S149 157 174 157"/>
-      <path d="M96 153 C129 153 140 72 174 72"/>
-      <path d="M96 110 C142 110 180 115 220 115"/>
+    <g fill="none" stroke="#415952" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M48 79L126 61"/>
+      <path d="M48 79L126 97"/>
+      <path d="M48 115L126 97"/>
+      <path d="M48 115L126 133"/>
+      <path d="M48 151L126 133"/>
+      <path d="M48 151L126 169"/>
+      <path d="M126 61L204 91"/>
+      <path d="M126 97L204 91"/>
+      <path d="M126 97L204 139"/>
+      <path d="M126 133L204 91"/>
+      <path d="M126 133L204 139"/>
+      <path d="M126 169L204 139"/>
     </g>
-    <g fill="none" stroke-width="1.8" stroke-linecap="round">
-      <path class="neural-signal" d="M38 76 C65 76 66 110 96 110 S147 72 174 72 S198 98 220 115" pathLength="100" stroke="#5EE3B3" style="animation-delay:-0.4s;animation-duration:6.8s"/>
-      <path class="neural-signal" d="M38 153 C61 153 72 110 96 110 S144 157 174 157 S199 129 220 115" pathLength="100" stroke="#70CBE4" style="animation-delay:-2.5s;animation-duration:7.6s"/>
-      <path class="neural-signal" d="M96 110 C142 110 180 115 220 115" pathLength="100" stroke="#5EE3B3" style="animation-delay:-4.6s;animation-duration:5.9s"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path class="network-signal" d="M48 79L126 61L204 91" pathLength="100" stroke="#5EE3B3" style="animation-delay:-0.0s"/>
+      <path class="network-signal" d="M48 115L126 133L204 139" pathLength="100" stroke="#70CBE4" style="animation-delay:-2.0s"/>
+      <path class="network-signal" d="M48 151L126 169L204 139" pathLength="100" stroke="#5EE3B3" style="animation-delay:-4.0s"/>
     </g>
-    <g fill="#5EE3B3">
-      <circle class="neural-node" cx="38" cy="76" r="2.3" opacity=".65" style="animation-delay:-0.00s"/>
-      <circle class="neural-node" cx="38" cy="153" r="2.3" opacity=".65" style="animation-delay:-0.73s"/>
-      <circle class="neural-node" cx="96" cy="110" r="2.3" opacity=".65" style="animation-delay:-1.46s"/>
-      <circle class="neural-node" cx="96" cy="153" r="2.3" opacity=".65" style="animation-delay:-2.19s"/>
-      <circle class="neural-node" cx="174" cy="72" r="2.3" opacity=".65" style="animation-delay:-2.92s"/>
-      <circle class="neural-node" cx="174" cy="157" r="2.3" opacity=".65" style="animation-delay:-3.65s"/>
-      <circle class="neural-node" cx="220" cy="115" r="3.4" opacity=".65" style="animation-delay:-4.38s"/>
+    <g>
+      <circle cx="48" cy="79" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="48" cy="115" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="48" cy="151" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="61" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="97" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="133" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="169" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="204" cy="91" r="5" fill="#161D24" stroke="#5EE3B3" stroke-width="1.5"/><circle class="network-core" cx="204" cy="91" r="2.1" fill="#5EE3B3" opacity=".75" style="animation-delay:-0.0s"/>
+      <circle cx="204" cy="139" r="5" fill="#161D24" stroke="#5EE3B3" stroke-width="1.5"/><circle class="network-core" cx="204" cy="139" r="2.1" fill="#5EE3B3" opacity=".75" style="animation-delay:-2.0s"/>
     </g>
-    <circle cx="220" cy="115" r="7.5" fill="none" stroke="#5EE3B3" stroke-width="1" opacity=".24"/>
   </g>
   <g class="neural-wing" transform="translate(960 0) scale(-1 1)" aria-hidden="true">
-    <g fill="none" stroke="#5EE3B3" stroke-opacity=".23" stroke-width="1.15" stroke-linecap="round">
-      <path d="M38 76 C65 76 66 110 96 110 S147 72 174 72 S198 98 220 115"/>
-      <path d="M38 153 C61 153 72 110 96 110 S144 157 174 157 S199 129 220 115"/>
-      <path d="M38 76 C72 76 67 153 96 153 S149 157 174 157"/>
-      <path d="M96 153 C129 153 140 72 174 72"/>
-      <path d="M96 110 C142 110 180 115 220 115"/>
+    <g fill="none" stroke="#415952" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M48 79L126 61"/>
+      <path d="M48 79L126 97"/>
+      <path d="M48 115L126 97"/>
+      <path d="M48 115L126 133"/>
+      <path d="M48 151L126 133"/>
+      <path d="M48 151L126 169"/>
+      <path d="M126 61L204 91"/>
+      <path d="M126 97L204 91"/>
+      <path d="M126 97L204 139"/>
+      <path d="M126 133L204 91"/>
+      <path d="M126 133L204 139"/>
+      <path d="M126 169L204 139"/>
     </g>
-    <g fill="none" stroke-width="1.8" stroke-linecap="round">
-      <path class="neural-signal" d="M38 76 C65 76 66 110 96 110 S147 72 174 72 S198 98 220 115" pathLength="100" stroke="#5EE3B3" style="animation-delay:-1.3s;animation-duration:6.8s"/>
-      <path class="neural-signal" d="M38 153 C61 153 72 110 96 110 S144 157 174 157 S199 129 220 115" pathLength="100" stroke="#70CBE4" style="animation-delay:-3.4s;animation-duration:7.6s"/>
-      <path class="neural-signal" d="M96 110 C142 110 180 115 220 115" pathLength="100" stroke="#5EE3B3" style="animation-delay:-5.5s;animation-duration:5.9s"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path class="network-signal" d="M48 79L126 61L204 91" pathLength="100" stroke="#5EE3B3" style="animation-delay:-1.1s"/>
+      <path class="network-signal" d="M48 115L126 133L204 139" pathLength="100" stroke="#70CBE4" style="animation-delay:-3.1s"/>
+      <path class="network-signal" d="M48 151L126 169L204 139" pathLength="100" stroke="#5EE3B3" style="animation-delay:-5.1s"/>
     </g>
-    <g fill="#5EE3B3">
-      <circle class="neural-node" cx="38" cy="76" r="2.3" opacity=".65" style="animation-delay:-1.80s"/>
-      <circle class="neural-node" cx="38" cy="153" r="2.3" opacity=".65" style="animation-delay:-2.53s"/>
-      <circle class="neural-node" cx="96" cy="110" r="2.3" opacity=".65" style="animation-delay:-3.26s"/>
-      <circle class="neural-node" cx="96" cy="153" r="2.3" opacity=".65" style="animation-delay:-3.99s"/>
-      <circle class="neural-node" cx="174" cy="72" r="2.3" opacity=".65" style="animation-delay:-4.72s"/>
-      <circle class="neural-node" cx="174" cy="157" r="2.3" opacity=".65" style="animation-delay:-5.45s"/>
-      <circle class="neural-node" cx="220" cy="115" r="3.4" opacity=".65" style="animation-delay:-6.18s"/>
+    <g>
+      <circle cx="48" cy="79" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="48" cy="115" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="48" cy="151" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="61" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="97" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="133" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="126" cy="169" r="4" fill="#161D24" stroke="#688C80" stroke-width="1.2"/>
+      <circle cx="204" cy="91" r="5" fill="#161D24" stroke="#5EE3B3" stroke-width="1.5"/><circle class="network-core" cx="204" cy="91" r="2.1" fill="#5EE3B3" opacity=".75" style="animation-delay:-1.1s"/>
+      <circle cx="204" cy="139" r="5" fill="#161D24" stroke="#5EE3B3" stroke-width="1.5"/><circle class="network-core" cx="204" cy="139" r="2.1" fill="#5EE3B3" opacity=".75" style="animation-delay:-3.1s"/>
     </g>
-    <circle cx="220" cy="115" r="7.5" fill="none" stroke="#5EE3B3" stroke-width="1" opacity=".24"/>
   </g>
   <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" text-anchor="middle">
     <text x="480" y="63" font-size="12" font-weight="600" letter-spacing="2.5" fill="#5EE3B3">BUILD · AUTOMATE · EVOLVE</text>
