@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Unes Jami — AI Automation and Robotics Developer, animated neural network banner">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner.svg">
+    <img src="./assets/profile-banner.svg" width="100%" alt="Unes Jami — Automation, Web &amp; Software Developer">
+  </picture>
 </p>
 
 <p align="center">
