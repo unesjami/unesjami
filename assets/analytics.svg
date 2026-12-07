@@ -1,53 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity and engineering portfolio</title>
-<desc id="desc">Three aligned dashboards: repository growth, repository languages and project focus. Donut chart segments have rounded caps and nearly seamless transitions, based on 15 project repositories as of October 16, 2026.</desc>
-<defs><linearGradient id="growth" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#22C55E" stop-opacity=".22"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></linearGradient></defs>
+<title id="title">GitHub project activity — December 2026</title>
+<desc id="desc">Snapshot: 18 project repositories, up from 15 in the October profile snapshot; 5 public and 13 private. At least 300 recent commit entries observed in three selected repositories, with a 100-entry retrieval cap per repository. Profile repository excluded.</desc>
 <rect width="1200" height="356" rx="16" fill="#FFFFFF"/>
-<g font-family="Segoe UI,Arial,sans-serif">
-<g transform="translate(16 13)">
-<rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
-<text x="186" y="34" text-anchor="middle" font-size="21" fill="#0F172A" font-weight="700">Repository Growth</text>
-<text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">Project repositories · last 12 months</text>
-<g stroke="#E2E8F0"><path d="M17 78H346 M17 126H346 M17 175H346 M17 224H346"/></g>
-<path d="M 17,224 L 130.7,214.3 L 149.6,204.6 L 270.0,194.9 L 273.6,185.2 L 279.0,175.5 L 284.4,165.8 L 312.3,156.1 L 314.1,146.4 L 317.7,136.7 L 318.6,127.0 L 324.0,117.3 L 328.5,107.6 L 338.4,97.9 L 342.0,88.2 L 345.6,78.5 L 345.6,224 Z" fill="url(#growth)"/>
-<polyline points="17.0,224.0 130.7,214.3 149.6,204.6 270.0,194.9 273.6,185.2 279.0,175.5 284.4,165.8 312.3,156.1 314.1,146.4 317.7,136.7 318.6,127.0 324.0,117.3 328.5,107.6 338.4,97.9 342.0,88.2 345.6,78.5" fill="none" stroke="#16A34A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="345.6" cy="78.5" r="5" fill="#16A34A" stroke="#FFFFFF" stroke-width="2.5"/>
-<text x="17" y="251" font-size="12" fill="#64748B">Oct '25</text>
-<text x="112" y="251" font-size="12" fill="#64748B">Feb</text>
-<text x="218" y="251" font-size="12" fill="#64748B">Jun</text>
-<text x="345" y="251" text-anchor="end" font-size="12" fill="#64748B">Oct '26</text>
-<text x="186" y="290" text-anchor="middle" font-size="23" font-weight="700" fill="#0F172A">15 projects</text>
-<text x="186" y="313" text-anchor="middle" font-size="13" fill="#64748B">7 new since Sep 15, 2026</text>
-</g>
-<g transform="translate(414 13)">
-<rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
-<text x="186" y="34" text-anchor="middle" font-size="21" fill="#0F172A" font-weight="700">Repository Languages</text>
-<text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">Primary GitHub language · by repo</text>
-<path d="M 195.31 93.69 A 63 63 0 0 1 241.37 186.06" fill="none" stroke="#2563EB" stroke-width="18" stroke-linecap="round"/>
-<path d="M 230.16 200.93 A 63 63 0 0 1 174.52 217.95" fill="none" stroke="#0EA5E9" stroke-width="18" stroke-linecap="round"/>
-<path d="M 156.91 211.88 A 63 63 0 0 1 129.30 183.45" fill="none" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
-<path d="M 123.75 165.67 A 63 63 0 0 1 130.29 126.59" fill="none" stroke="#14B8A6" stroke-width="18" stroke-linecap="round"/>
-<path d="M 141.32 111.58 A 63 63 0 0 1 176.69 93.69" fill="none" stroke="#6366F1" stroke-width="18" stroke-linecap="round"/>
-<text x="186" y="154" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">15</text>
-<text x="186" y="174" text-anchor="middle" font-size="13" fill="#64748B">repositories</text>
-<circle cx="33" cy="253" r="5.5" fill="#2563EB"/><text x="46" y="258" fill="#334155" font-size="14">Python · 6</text>
-<circle cx="198" cy="253" r="5.5" fill="#0EA5E9"/><text x="211" y="258" fill="#334155" font-size="14">TypeScript · 3</text>
-<circle cx="33" cy="278" r="5.5" fill="#F59E0B"/><text x="46" y="283" fill="#334155" font-size="14">JavaScript · 2</text>
-<circle cx="198" cy="278" r="5.5" fill="#14B8A6"/><text x="211" y="283" fill="#334155" font-size="14">C++ · 2</text>
-<circle cx="33" cy="303" r="5.5" fill="#6366F1"/><text x="46" y="308" fill="#334155" font-size="14">HTML · 2</text>
-</g>
-<g transform="translate(812 13)">
-<rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
-<text x="186" y="34" text-anchor="middle" font-size="21" fill="#0F172A" font-weight="700">Project Focus</text>
-<text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">Portfolio groupings · by repo</text>
-<path d="M 195.31 93.69 A 63 63 0 0 1 193.35 218.57" fill="none" stroke="#0EA5E9" stroke-width="18" stroke-linecap="round"/>
-<path d="M 174.74 217.98 A 63 63 0 0 1 128.14 131.08" fill="none" stroke="#6366F1" stroke-width="18" stroke-linecap="round"/>
-<path d="M 137.95 115.25 A 63 63 0 0 1 176.69 93.69" fill="none" stroke="#14B8A6" stroke-width="18" stroke-linecap="round"/>
-<text x="186" y="154" text-anchor="middle" font-size="30" font-weight="700" fill="#0F172A">15</text>
-<text x="186" y="174" text-anchor="middle" font-size="13" fill="#64748B">repositories</text>
-<circle cx="92" cy="253" r="5.5" fill="#0EA5E9"/><text x="105" y="258" fill="#334155" font-size="14">AI &amp; Bots · 8</text>
-<circle cx="92" cy="278" r="5.5" fill="#6366F1"/><text x="105" y="283" fill="#334155" font-size="14">Web &amp; Cloud · 5</text>
-<circle cx="92" cy="303" r="5.5" fill="#14B8A6"/><text x="105" y="308" fill="#334155" font-size="14">Robotics · 2</text>
-</g>
-</g>
-</svg>
+<g font-family="Segoe UI,Arial,sans-serif"><g transform="translate(16 13)"><rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/><text x="186" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">Repository Growth</text><text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">October to December 2026</text><text x="186" y="119" text-anchor="middle" font-size="48" font-weight="750" fill="#0F172A">18</text><text x="186" y="142" text-anchor="middle" font-size="14" fill="#64748B">Project repositories</text><g transform="translate(25 167)"><text x="0" y="15" font-size="13" fill="#475569">Oct 16</text><rect x="75" y="2" width="221" height="16" rx="8" fill="#E2E8F0"/><rect x="75" y="2" width="184.17" height="16" rx="8" fill="#94A3B8"/><text x="322" y="15" text-anchor="end" font-size="13" font-weight="700" fill="#334155">15</text><text x="0" y="49" font-size="13" fill="#475569">Dec 7</text><rect x="75" y="36" width="221" height="16" rx="8" fill="#16A34A"/><text x="322" y="49" text-anchor="end" font-size="13" font-weight="700" fill="#166534">18</text></g><rect x="114" y="246" width="144" height="32" rx="16" fill="#DCFCE7"/><text x="186" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">+3 repos · +20%</text><text x="186" y="303" text-anchor="middle" font-size="12" fill="#64748B">Two snapshots · profile repo excluded</text></g><g transform="translate(414 13)"><rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/><text x="186" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">Repository Visibility</text><text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">Public and private project repositories</text><circle cx="186" cy="157" r="65" fill="none" stroke="#6366F1" stroke-width="19"/><circle cx="186" cy="157" r="65" fill="none" stroke="#16A34A" stroke-width="19" stroke-dasharray="113.45 294.96" transform="rotate(-90 186 157)"/><text x="186" y="157" text-anchor="middle" font-size="32" font-weight="700" fill="#0F172A">18</text><text x="186" y="179" text-anchor="middle" font-size="13" fill="#64748B">projects</text><circle cx="68" cy="253" r="5" fill="#16A34A"/><text x="81" y="258" font-size="14" fill="#334155">Public · 5</text><circle cx="200" cy="253" r="5" fill="#6366F1"/><text x="213" y="258" font-size="14" fill="#334155">Private · 13</text><text x="186" y="303" text-anchor="middle" font-size="12" fill="#64748B">Visibility verified · December 7, 2026</text></g><g transform="translate(812 13)"><rect x=".75" y=".75" width="371.5" height="328.5" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/><text x="186" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">Recent Development</text><text x="186" y="57" text-anchor="middle" font-size="13" fill="#64748B">Selected repository activity</text><text x="186" y="124" text-anchor="middle" font-size="46" font-weight="750" fill="#0F172A">300+</text><text x="186" y="146" text-anchor="middle" font-size="14" fill="#64748B">Recent commit entries observed</text><g transform="translate(28 168)"><text x="0" y="13" font-size="13" fill="#334155">WordFlow</text><rect x="136" y="1" width="132" height="13" rx="6.5" fill="#14B8A6"/><text x="316" y="13" text-anchor="end" font-size="13" font-weight="700" fill="#334155">100+</text></g><g transform="translate(28 200)"><text x="0" y="13" font-size="13" fill="#334155">Personal portfolio</text><rect x="136" y="1" width="132" height="13" rx="6.5" fill="#16A34A"/><text x="316" y="13" text-anchor="end" font-size="13" font-weight="700" fill="#334155">100+</text></g><g transform="translate(28 232)"><text x="0" y="13" font-size="13" fill="#334155">Karyar website</text><rect x="136" y="1" width="132" height="13" rx="6.5" fill="#6366F1"/><text x="316" y="13" text-anchor="end" font-size="13" font-weight="700" fill="#334155">100+</text></g><text x="186" y="286" text-anchor="middle" font-size="12" fill="#64748B">Nov 8 – Dec 7, 2026 · 3 selected repos</text><text x="186" y="303" text-anchor="middle" font-size="11" fill="#64748B">API sample cap; not total personal contributions</text></g></g></svg>
