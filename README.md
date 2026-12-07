@@ -63,7 +63,7 @@
 <tr>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/faranovin-services.svg" width="100%" alt="Faranovin Services private-source project"></td>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/embedded.svg" width="100%" alt="Arduino &amp; ESP32 technology focus"></td>
-<td width="33%" align="center" valign="middle"><a href="https://unesjami.github.io/WordFlow/"><img src="./assets/project-cards/wordflow.svg" width="100%" alt="WordFlow project link"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://wordflow-web.pages.dev/"><img src="./assets/project-cards/wordflow.svg" width="100%" alt="WordFlow project link"></a></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/faranovin-academy.svg" width="100%" alt="Faranovin Academy private-source project"></td>
