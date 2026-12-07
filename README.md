@@ -19,16 +19,24 @@
 ## What I Build
 
 <p align="center">
-  <img src="./assets/focus-overview.svg" width="100%" alt="AI and Telegram automation, web and cloud applications, robotics and computer vision">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/focus-overview.svg">
+    <img src="./assets/focus-overview.svg" width="100%" alt="AI and Telegram automation, web and cloud applications, robotics and computer vision">
+  </picture>
 </p>
 
 ## GitHub Activity
 
 <p align="center">
-  <img src="./assets/analytics.svg" width="100%" alt="December 2026: 18 project repositories, 5 public and 13 private, and at least 300 recent commit entries across three selected repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics.svg">
+    <img src="./assets/analytics.svg" width="100%" alt="December 2026: 18 project repositories, 5 public and 13 private, and at least 300 recent commit entries across three selected repositories">
+  </picture>
 </p>
 
-<p align="center"><sub>Snapshot: December 7, 2026 · 19 repositories including this profile · 18 project repositories. Growth is measured against the previous October 16 snapshot. Recent activity counts are lower bounds from up to 100 commit entries per selected repository, not total personal contributions.</sub></p>
+<p align="center"><sub>Updated December 7, 2026 · 19 repositories, including this profile.<br>Growth is measured from the October 16 snapshot. Activity shows up to 100 observed commits per selected repository, not total personal contributions.</sub></p>
 
 <p align="center"><a href="https://github.com/unesjami?tab=repositories">Public repositories</a> · <a href="https://github.com/unesjami#year-list-container">GitHub contribution activity</a></p>
 
