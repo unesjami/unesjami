@@ -25,8 +25,22 @@
 ## GitHub Activity
 
 <p align="center">
-  <img src="./assets/analytics.svg" width="100%" alt="Repository growth, languages and project focus based on 15 project repositories as of October 2026">
+  <img src="./assets/analytics.svg" width="100%" alt="December 2026: 18 project repositories, 5 public and 13 private, and at least 300 recent commit entries across three selected repositories">
 </p>
+
+<p align="center"><sub>Snapshot: December 7, 2026 · 19 repositories including this profile · 18 project repositories. Growth is measured against the previous October 16 snapshot. Recent activity counts are lower bounds from up to 100 commit entries per selected repository, not total personal contributions.</sub></p>
+
+<p align="center"><a href="https://github.com/unesjami?tab=repositories">Public repositories</a> · <a href="https://github.com/unesjami#year-list-container">GitHub contribution activity</a></p>
+
+## Recent Development
+
+| Project | Recent progress |
+| --- | --- |
+| [Personal Portfolio](https://unes-personal.unesjami2020.workers.dev/) | React and TypeScript interface, interactive 3D portfolio gallery, multi-image project previews, responsive navigation, device-aware themes, and startup error handling. |
+| [WordFlow](https://github.com/unesjami/WordFlow) | Bilingual vocabulary training, staged lesson workflows, memorization progress, speaking practice, and flexible word selection. |
+| Karyar Website | Registration and course management, email delivery progress, multilingual SEO, and public-site performance improvements. |
+
+<sub>Development highlights reflect repository changes; production deployment status is not implied.</sub>
 
 ## Projects by Category
 
@@ -49,7 +63,7 @@
 <tr>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/faranovin-services.svg" width="100%" alt="Faranovin Services private-source project"></td>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/embedded.svg" width="100%" alt="Arduino &amp; ESP32 technology focus"></td>
-<td width="33%" align="center" valign="middle"><a href="https://unesjami.github.io/Word-Update/"><img src="./assets/project-cards/wordflow.svg" width="100%" alt="WordFlow project link"></a></td>
+<td width="33%" align="center" valign="middle"><a href="https://unesjami.github.io/WordFlow/"><img src="./assets/project-cards/wordflow.svg" width="100%" alt="WordFlow project link"></a></td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle"><img src="./assets/project-cards/faranovin-academy.svg" width="100%" alt="Faranovin Academy private-source project"></td>
@@ -77,7 +91,7 @@
 - [Gesture Interaction Robot](https://github.com/unesjami/Gesture-Interaction-Robot-GIR-)
 - [Bluetooth-Controlled Arduino Car](https://github.com/unesjami/Bluetooth-Controlled-Arduino-Car)
 - [TimeOS](https://github.com/unesjami/TimeOS)
-- [Word Update / WordFlow](https://github.com/unesjami/Word-Update)
+- [WordFlow](https://github.com/unesjami/WordFlow)
 
 </details>
 
@@ -96,6 +110,8 @@
   <img src="https://img.shields.io/badge/Workers-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare Workers">
   <img src="https://img.shields.io/badge/D1-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare D1">
   <img src="https://img.shields.io/badge/R2-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare R2">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Web_Speech_API-0F766E?style=flat-square" alt="Web Speech API">
 </p>
 
 <p align="center"><strong>Robotics &amp; Vision</strong></p>
